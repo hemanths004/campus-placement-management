@@ -1,0 +1,26 @@
+# .gitignore
+# Maven & Gradle
+/target/
+/.m2/
+/.mvn/
+# Node
+/node_modules/
+/.npm_cache/
+# IDE / editor
+/.idea/
+/.vscode/
+*.iml
+# OS files
+.DS_Store
+Thumbs.db
+# Logs
+*.log
+# Build artefacts
+*.class
+*.jar
+*.war
+*.ear
+# Python virtual env (if any)
+venv/
+# Others
+*.pdf
